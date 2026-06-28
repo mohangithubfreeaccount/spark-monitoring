@@ -1,6 +1,6 @@
 # Monitoring Azure Databricks in an Azure Log Analytics Workspace added for skill test
 
-This repository extends the core monitoring functionality of Azure Databricks to send streaming query event information to Azure Log Analytics. It has the following directory structure:
+This repository extends the core monitoring functionality of Azure Databricks to send streaming query event information to Azure Log Analytics. It has the following directory structure: some changes
 
 /src  
 &nbsp;&nbsp;/spark-jobs  
